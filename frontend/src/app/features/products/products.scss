@@ -1,0 +1,248 @@
+﻿:host {
+  display: block;
+}
+
+.products-shell {
+  min-height: 100vh;
+  padding: clamp(1.25rem, 4vw, 3rem);
+  background: radial-gradient(circle at 20% 20%, rgba(255, 255, 255, 0.08), transparent 35%),
+    radial-gradient(circle at 80% 0%, rgba(255, 255, 255, 0.1), transparent 30%),
+    linear-gradient(135deg, #0ea5e9, #2563eb 50%, #4f46e5);
+  color: #0f172a;
+}
+
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.header-row {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.75rem 1rem;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.14);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.18);
+  backdrop-filter: blur(10px);
+  margin-bottom: 1rem;
+}
+
+.header-row h1 {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #0f172a;
+  flex: 1;
+}
+
+.header-actions button mat-icon {
+  margin-right: 0.35rem;
+}
+
+.page {
+  display: grid;
+  grid-template-columns: 1fr;
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.97);
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.12);
+  backdrop-filter: blur(8px);
+}
+
+.table-card {
+  padding-bottom: 0.75rem;
+}
+
+.card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.card-title-group mat-card-title {
+  margin-bottom: 0.1rem;
+}
+
+.add-btn {
+  background: linear-gradient(120deg, #22c55e, #16a34a);
+  color: #fff;
+  box-shadow: 0 12px 25px rgba(22, 163, 74, 0.35);
+}
+
+.product-form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 0.75rem;
+}
+
+mat-form-field {
+  padding: auto;
+  margin-top: 40px;
+  width: 100%;
+}
+
+.product-form .full-width {
+  grid-column: 1 / -1;
+}
+
+.table-wrapper {
+  overflow: auto;
+  border-radius: 12px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.mat-mdc-header-cell,
+.mat-mdc-cell {
+  padding: 12px 16px;
+  vertical-align: middle;
+}
+
+.mat-mdc-header-cell {
+  font-weight: 700;
+  color: #0f172a;
+  background: #f0f2f6;
+  text-transform: uppercase;
+  font-size: 0.78rem;
+  letter-spacing: 0.02em;
+}
+
+.mat-mdc-row .mat-mdc-cell {
+  border-bottom: 1px solid #dbe1ec;
+}
+
+.mat-mdc-row:nth-child(even) .mat-mdc-cell {
+  background: #e4ebf8;
+}
+
+.mat-mdc-row:hover .mat-mdc-cell {
+  background: #d9e4f7;
+}
+
+.mat-mdc-cell {
+  transition: background-color 0.15s ease;
+}
+
+.mat-column-price,
+.mat-column-stock {
+  text-align: right;
+}
+
+.mat-column-actions {
+  text-align: center;
+  width: 210px;
+}
+
+.actions-head {
+  text-align: center;
+}
+
+.action-buttons {
+  display: inline-flex;
+  gap: 0.8rem;
+  align-items: center;
+  justify-content: center;
+}
+
+.action-buttons button {
+  margin: 0;
+  box-shadow: none;
+  transform: scale(0.9);
+}
+
+.edit-btn {
+  }
+
+.empty {
+  padding: 1rem;
+  color: #334155;
+}
+
+.error {
+  color: #b00020;
+  padding: 0.5rem 0;
+}
+
+mat-paginator {
+  padding: 0 1rem 0.25rem;
+}
+
+@media (max-width: 720px) {
+  .header-row {
+    flex-wrap: wrap;
+  }
+}
+
+.btn-view,
+.btn-edit,
+.btn-delete {
+  width: 32px !important;
+  height: 32px !important;
+  min-width: 32px !important;
+  min-height: 32px !important;
+  padding: 0 !important;
+  line-height: 32px;
+  border-radius: 8px;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.12);
+}
+
+.btn-view {
+  background: #e0ebff;
+  color: #0f52ba;
+}
+
+.btn-edit {
+  background: #fff4e0;
+  color: #b45309;
+}
+
+.btn-delete {
+  background: #ffe4e6;
+  color: #b91c1c;
+}
+
+
+
+
+
+
+:host ::ng-deep .product-dialog .mat-mdc-dialog-surface {
+  border-radius: 18px;
+  box-shadow: 0 28px 60px rgba(0, 0, 0, 0.28);
+  padding: 0;
+}
+
+:host ::ng-deep .product-dialog .mat-mdc-dialog-content {
+  padding: 20px 24px 12px;
+  max-height: 75vh;
+}
+
+:host ::ng-deep .product-dialog .mat-mdc-dialog-actions {
+  padding: 0 24px 20px;
+}
+
+:host ::ng-deep .product-dialog .mat-mdc-dialog-title {
+  padding: 20px 24px 0;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+:host ::ng-deep .product-dialog .product-form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1rem;
+}
+
+:host ::ng-deep .product-dialog mat-form-field.full-width {
+  grid-column: 1 / -1;
+}
+
+:host ::ng-deep .product-dialog .product-form { margin-top: 8px; }

@@ -1,0 +1,28 @@
+<div class="auth-shell">
+  <div class="auth-card">
+    <div class="heading">Iniciar sesión</div>
+    <p class="subheading">Accede con tu correo y contraseña.</p>
+
+    <form [formGroup]="form" (ngSubmit)="submit()" class="auth-form">
+      <mat-form-field appearance="outline">
+        <mat-label>Email</mat-label>
+        <input matInput type="email" formControlName="email" autocomplete="email" />
+        <mat-error *ngIf="emailCtrl?.hasError('required')">Requerido</mat-error>
+        <mat-error *ngIf="emailCtrl?.hasError('email')">Email inválido</mat-error>
+      </mat-form-field>
+
+      <mat-form-field appearance="outline">
+        <mat-label>Contraseña</mat-label>
+        <input matInput type="password" formControlName="password" autocomplete="current-password" />
+        <mat-error *ngIf="passwordCtrl?.hasError('required')">Requerida</mat-error>
+        <mat-error *ngIf="passwordCtrl?.hasError('minlength')">
+          Mínimo 6 caracteres
+        </mat-error>
+      </mat-form-field>
+
+      <button mat-raised-button color="primary" type="submit" [disabled]="loading" class="submit-btn">
+        {{ loading ? 'Entrando...' : 'Entrar' }}
+      </button>
+    </form>
+  </div>
+</div>
